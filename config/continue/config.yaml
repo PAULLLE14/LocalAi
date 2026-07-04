@@ -1,0 +1,30 @@
+name: Local AI Coding
+version: 1.0.0
+schema: v1
+
+models:
+  - name: qwen2.5-coder-14b
+    provider: ollama
+    model: qwen2.5-coder:14b
+  - name: qwen2.5-coder-7b
+    provider: ollama
+    model: qwen2.5-coder:7b
+  - name: deepseek-r1-8b
+    provider: ollama
+    model: deepseek-r1:8b
+
+context:
+  - provider: code
+  - provider: docs
+  - provider: diff
+  - provider: terminal
+
+roles:
+  chat:
+    model: qwen2.5-coder-14b
+  edit:
+    model: qwen2.5-coder-14b
+  apply:
+    model: qwen2.5-coder-14b
+  autocomplete:
+    model: qwen2.5-coder-7b

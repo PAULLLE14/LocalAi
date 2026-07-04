@@ -1,0 +1,30 @@
+# Runtime artifacts
+logs/
+*.log
+
+# Local environment files / secrets
+.env
+.env.local
+
+# Persoenlicher Vault: private Konversationen, Projekt-Mirrors, Notizen.
+# Bewusst NICHT im (oeffentlichen) Repo.
+Vault/
+obsidian/projects/
+
+# Laufzeitdaten (SQLite, Ressourcen-Logs)
+data/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Obsidian cache
+.obsidian/workspace*.json
+.obsidian/cache/
+
+# Claude Code lokale Laufzeit-/Session-Dateien
+.claude/
